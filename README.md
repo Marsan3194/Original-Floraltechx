@@ -1,4 +1,4 @@
-# Original-Floraltechx 🌸
+# Original-Floraltech 🌸
 
 Sistema integral de gestión para florerías con control de inventario, administración de empleados y gestión de pedidos.
 
